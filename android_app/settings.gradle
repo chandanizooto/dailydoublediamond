@@ -1,0 +1,2 @@
+rootProject.name = "daily diamond"
+include ':app'

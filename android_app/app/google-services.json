@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "342804442197",
+    "project_id": "daily-double-diamond-fa66d",
+    "storage_bucket": "daily-double-diamond-fa66d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:342804442197:android:a13def643838ce4b00f8dc",
+        "android_client_info": {
+          "package_name": "com.app.dailydiamondguide"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAS6ahFJ3dwNwn6EkMSK9SqsI70zK6CrA8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

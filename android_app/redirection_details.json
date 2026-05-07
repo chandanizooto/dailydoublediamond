@@ -1,0 +1,28 @@
+[
+   {
+      "config_enable": true,
+      "show_ads": true,
+      "cpm_url": "https://app.idx.ac/usp/ipconfig.json",
+      "splash_fn": "https://www.wtskora.com/robq.html?utm_source=ultimateskinspack&utm_medium=app&utm_campaign=wtskora_experiment&utm_content=splash",
+      "lang_fn": "https://www.wtskora.com/robq.html?utm_source=ultimateskinspack&utm_medium=app&utm_campaign=wtskora_experiment&utm_content=language",
+      "intro_fn": "https://www.wtskora.com/robq.html?utm_source=ultimateskinspack&utm_medium=app&utm_campaign=wtskora_experiment&utm_content=intro",
+      "home_fn": "https://www.wtskora.com/robq.html?utm_source=ultimateskinspack&utm_medium=app&utm_campaign=wtskora_experiment&utm_content=home",
+      "setting_fn": "https://www.wtskora.com/robq.html?utm_source=ultimateskinspack&utm_medium=app&utm_campaign=wtskora_experiment&utm_content=settings",
+      "maps_fn": "https://www.wtskora.com/robq.html?utm_source=ultimateskinspack&utm_medium=app&utm_campaign=wtskora_experiment&utm_content=maps",
+      "skins_fn": "https://www.wtskora.com/robq.html?utm_source=ultimateskinspack&utm_medium=app&utm_campaign=wtskora_experiment&utm_content=skins",
+      "texture_fn": "https://www.wtskora.com/robq.html?utm_source=ultimateskinspack&utm_medium=app&utm_campaign=wtskora_experiment&utm_content=texture",
+      "bedrocks_fn": "https://www.wtskora.com/robq.html?utm_source=ultimateskinspack&utm_medium=app&utm_campaign=wtskora_experiment&utm_content=bedrocks",
+      "skinholder_fn": "https://www.wtskora.com/robq.html?utm_source=ultimateskinspack&utm_medium=app&utm_campaign=wtskora_experiment&utm_content=skinholder",
+      "itemholder_fn": "https://www.wtskora.com/robq.html?utm_source=ultimateskinspack&utm_medium=app&utm_campaign=wtskora_experiment&utm_content=itemholder",
+      "emotes_fn": "https://www.wtskora.com/robq.html?utm_source=ultimateskinspack&utm_medium=app&utm_campaign=wtskora_experiment&utm_content=emotes",
+      "bundles_fn": "https://www.wtskora.com/robq.html?utm_source=ultimateskinspack&utm_medium=app&utm_campaign=wtskora_experiment&utm_content=bundles",
+      "weapons_fn": "https://www.wtskora.com/robq.html?utm_source=ultimateskinspack&utm_medium=app&utm_campaign=wtskora_experiment&utm_content=weapons",
+      "vehicles_fn": "https://www.wtskora.com/robq.html?utm_source=ultimateskinspack&utm_medium=app&utm_campaign=wtskora_experiment&utm_content=vehicles",
+      "pets_fn": "https://www.wtskora.com/robq.html?utm_source=ultimateskinspack&utm_medium=app&utm_campaign=wtskora_experiment&utm_content=pets",
+      "characters_fn": "https://www.wtskora.com/robq.html?utm_source=ultimateskinspack&utm_medium=app&utm_campaign=wtskora_experiment&utm_content=characters",
+      "tips_fn": "https://www.wtskora.com/robq.html?utm_source=ultimateskinspack&utm_medium=app&utm_campaign=wtskora_experiment&utm_content=tips",
+      "calculator_fn": "https://www.wtskora.com/robq.html?utm_source=ultimateskinspack&utm_medium=app&utm_campaign=wtskora_experiment&utm_content=calculator",
+      "parachute_fn": "https://www.wtskora.com/robq.html?utm_source=ultimateskinspack&utm_medium=app&utm_campaign=wtskora_experiment&utm_content=parachute",
+      "claim_flow_fn": "https://www.wtskora.com/robq.html?utm_source=ultimateskinspack&utm_medium=app&utm_campaign=wtskora_experiment&utm_content=claim_flow"
+   }
+]
